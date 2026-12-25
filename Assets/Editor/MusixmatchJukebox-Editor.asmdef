@@ -1,0 +1,10 @@
+{
+  "name": "MusixmatchJukebox-Editor",
+  "references": [
+    "MusixmatchJukebox"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
